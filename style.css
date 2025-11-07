@@ -1,0 +1,204 @@
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body
+{
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: #f4f4f4;
+  color: #333333;
+  font-family: Georgia, serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+}
+
+.cv-container
+{
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.justified
+{
+  text-align: justify;
+}
+
+/* Left column */
+aside
+{
+  width: 33%;
+  padding: 30px 20px;
+  background: #004225;
+  color: #fff2d2;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+aside a {
+  color: #f2d29a;
+}
+
+aside a:active {
+  color: #fff2d2;
+}
+
+aside a:visited {
+  color: #f2d29a;
+}
+
+aside h1, h2, h3, h5, h6 {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+aside h4 {
+  margin-top: 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1.1em;
+  border-bottom: 2px solid #fff2d2;
+  padding-bottom: 5px;
+}
+
+aside ul {
+  list-style: none;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+aside ul li {
+  margin-bottom: 5px;
+  line-height: 1.2em;
+}
+
+.profile
+{
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile h2 {
+  margin-top: 10px;
+  font-size: 1.5em;
+}
+
+.profile h3 {
+  font-weight: 300;
+  color: #a6b0c1;
+}
+
+/*
+.avatar
+{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  object-fit: cover;
+}
+.avatar
+{
+  clip-path: ellipse(28% 28% at 50% 25%);
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  overflow: hidden;
+}
+.avatar
+{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-position: 50% 10%;
+  margin-left: 900px;
+  margin-top: 280px;
+  object-fit: cover;
+  overflow: hidden;
+}
+.avatar
+{
+  clip-path: ellipse(50% 40% at 50% 10%);
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+object-view-box: xywh(900px 280px 2320px 2320px);
+clip-path: xywh(50px 50px 58% 40% round 50%);
+transform: scale(3.0);
+clip-path: inset(280px 300px 700px 900px);
+clip-path: view-box(900px 280px 2320px 2320px);
+*/
+.avatar
+{
+  /*
+    * margin: auto                 - makes the picture centered
+    * border-radius: 50%           - makes the border completely circular
+    * background-size: 190%        - zooms the picture, to enlarge the face
+    * background-position: 50% 12% - moves the focus point of the original picture to the area that should be displayed (the face)
+    * border: 3px solid #fff2d2    - adds a border line to the picture
+    */
+  margin: auto;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-image: url('https://images.unsplash.com/photo-1656432606161-41c3071950ca');
+  background-size: 190%;
+  background-position: 50% 12%;
+  border: 3px solid #fff2d2;
+}
+
+/* Right column */
+.content {
+  width: 67%;
+  padding: 30px;
+}
+
+.content h2 {
+  color: #273043;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.summary p {
+  margin-bottom: 20px;
+  line-height: 1.6em;
+}
+
+.job {
+  margin-bottom: 20px;
+}
+
+.job h3 {
+  color: #273043;
+}
+
+.job h4 {
+  font-weight: normal;
+  color: #555;
+}
+
+.job .years {
+  font-family: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+  font-style: italic;
+  color: #888;
+  font-size: 0.9em;
+}
+
+.job ul {
+  margin-top: 8px;
+  margin-left: 20px;
+}
+
+.education p {
+  margin-top: 10px;
+  line-height: 1.5em;
+}
